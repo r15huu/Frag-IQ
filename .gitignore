@@ -1,0 +1,19 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local app/runtime files
+.streamlit/secrets.toml
+
+# Local notes
+INTERVIEW_QUESTIONS.md
+PROJECT_WORK_LOG.md
+
+# Data artifacts
+data/raw/
+
+# Large generated artifacts can be rebuilt
+models/*.joblib
+reports/*.html

@@ -1,0 +1,8 @@
+Model,Accuracy
+Baseline Most Frequent,0.5
+V2 Economy Advantage Pipeline,0.5952759031361652
+V4 Round Phase + Economy Ratios,0.5988487495037713
+V5 Score Context Logistic Regression,0.6147280666931322
+V5 Score Context Gradient Boosting,0.6198888447796744
+V6 Pressure Context Logistic Regression,0.6123461691147281
+V6 Pressure Context Gradient Boosting,0.6165144898769352

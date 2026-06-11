@@ -1,0 +1,325 @@
+{
+  "selected_model": "V5 Score Context Gradient Boosting",
+  "selected_model_path": "/Users/r1shuu/Documents/Frag IQ/models/fragiq_round_win_pipeline.joblib",
+  "raw_data_path": "/Users/r1shuu/Documents/Frag IQ/data/raw/valorant-vct-2021-2025/vct_2025/matches/eco_rounds.csv",
+  "rows_after_feature_engineering": 25182,
+  "train_rows": 20144,
+  "test_rows": 5038,
+  "split_strategy": "GroupShuffleSplit by tournament/stage/match/map/round",
+  "target": "Round_Won",
+  "features": [
+    "Round Number",
+    "Map",
+    "Team",
+    "Type",
+    "Loadout_Value_Filled",
+    "Remaining_Credits_Num",
+    "Opponent_Loadout_Value",
+    "Opponent_Remaining_Credits",
+    "Loadout_Value_Advantage",
+    "Remaining_Credits_Advantage",
+    "Is_Pistol_Round",
+    "Is_Second_Round",
+    "Is_Bonus_Round",
+    "Is_Late_Round",
+    "Is_Overtime_Round",
+    "Loadout_Value_Ratio",
+    "Remaining_Credits_Ratio",
+    "Total_Economy_Value",
+    "Opponent_Total_Economy_Value",
+    "Total_Economy_Advantage",
+    "Team_Rounds_Won_Before",
+    "Opponent_Rounds_Won_Before",
+    "Score_Difference_Before",
+    "Total_Rounds_Played_Before"
+  ],
+  "results": [
+    {
+      "Model": "Baseline Most Frequent",
+      "Accuracy": 0.5,
+      "Confusion Matrix": [
+        [
+          2519,
+          0
+        ],
+        [
+          2519,
+          0
+        ]
+      ],
+      "Classification Report": {
+        "0": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1-score": 0.6666666666666666,
+          "support": 2519.0
+        },
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2519.0
+        },
+        "accuracy": 0.5,
+        "macro avg": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1-score": 0.3333333333333333,
+          "support": 5038.0
+        },
+        "weighted avg": {
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1-score": 0.3333333333333333,
+          "support": 5038.0
+        }
+      }
+    },
+    {
+      "Model": "V2 Economy Advantage Pipeline",
+      "Accuracy": 0.5952759031361652,
+      "Confusion Matrix": [
+        [
+          1493,
+          1026
+        ],
+        [
+          1013,
+          1506
+        ]
+      ],
+      "Classification Report": {
+        "0": {
+          "precision": 0.5957701516360734,
+          "recall": 0.592695514092894,
+          "f1-score": 0.5942288557213931,
+          "support": 2519.0
+        },
+        "1": {
+          "precision": 0.5947867298578199,
+          "recall": 0.5978562921794363,
+          "f1-score": 0.5963175608790339,
+          "support": 2519.0
+        },
+        "accuracy": 0.5952759031361652,
+        "macro avg": {
+          "precision": 0.5952784407469467,
+          "recall": 0.5952759031361652,
+          "f1-score": 0.5952732083002135,
+          "support": 5038.0
+        },
+        "weighted avg": {
+          "precision": 0.5952784407469467,
+          "recall": 0.5952759031361652,
+          "f1-score": 0.5952732083002135,
+          "support": 5038.0
+        }
+      }
+    },
+    {
+      "Model": "V4 Round Phase + Economy Ratios",
+      "Accuracy": 0.5988487495037713,
+      "Confusion Matrix": [
+        [
+          1497,
+          1022
+        ],
+        [
+          999,
+          1520
+        ]
+      ],
+      "Classification Report": {
+        "0": {
+          "precision": 0.5997596153846154,
+          "recall": 0.5942834458118301,
+          "f1-score": 0.5970089730807577,
+          "support": 2519.0
+        },
+        "1": {
+          "precision": 0.5979543666404405,
+          "recall": 0.6034140531957126,
+          "f1-score": 0.600671803991306,
+          "support": 2519.0
+        },
+        "accuracy": 0.5988487495037713,
+        "macro avg": {
+          "precision": 0.598856991012528,
+          "recall": 0.5988487495037713,
+          "f1-score": 0.5988403885360318,
+          "support": 5038.0
+        },
+        "weighted avg": {
+          "precision": 0.598856991012528,
+          "recall": 0.5988487495037713,
+          "f1-score": 0.5988403885360319,
+          "support": 5038.0
+        }
+      }
+    },
+    {
+      "Model": "V5 Score Context Logistic Regression",
+      "Accuracy": 0.6147280666931322,
+      "Confusion Matrix": [
+        [
+          1513,
+          1006
+        ],
+        [
+          935,
+          1584
+        ]
+      ],
+      "Classification Report": {
+        "0": {
+          "precision": 0.6180555555555556,
+          "recall": 0.6006351726875744,
+          "f1-score": 0.6092208576605597,
+          "support": 2519.0
+        },
+        "1": {
+          "precision": 0.6115830115830115,
+          "recall": 0.62882096069869,
+          "f1-score": 0.6200822078684675,
+          "support": 2519.0
+        },
+        "accuracy": 0.6147280666931322,
+        "macro avg": {
+          "precision": 0.6148192835692836,
+          "recall": 0.6147280666931322,
+          "f1-score": 0.6146515327645136,
+          "support": 5038.0
+        },
+        "weighted avg": {
+          "precision": 0.6148192835692835,
+          "recall": 0.6147280666931322,
+          "f1-score": 0.6146515327645137,
+          "support": 5038.0
+        }
+      }
+    },
+    {
+      "Model": "V5 Score Context Gradient Boosting",
+      "Accuracy": 0.6198888447796744,
+      "Confusion Matrix": [
+        [
+          1506,
+          1013
+        ],
+        [
+          902,
+          1617
+        ]
+      ],
+      "Classification Report": {
+        "0": {
+          "precision": 0.6254152823920266,
+          "recall": 0.5978562921794363,
+          "f1-score": 0.6113253501116298,
+          "support": 2519.0
+        },
+        "1": {
+          "precision": 0.6148288973384031,
+          "recall": 0.6419213973799127,
+          "f1-score": 0.6280831229364925,
+          "support": 2519.0
+        },
+        "accuracy": 0.6198888447796744,
+        "macro avg": {
+          "precision": 0.6201220898652149,
+          "recall": 0.6198888447796744,
+          "f1-score": 0.6197042365240611,
+          "support": 5038.0
+        },
+        "weighted avg": {
+          "precision": 0.6201220898652149,
+          "recall": 0.6198888447796744,
+          "f1-score": 0.6197042365240613,
+          "support": 5038.0
+        }
+      }
+    },
+    {
+      "Model": "V6 Pressure Context Logistic Regression",
+      "Accuracy": 0.6123461691147281,
+      "Confusion Matrix": [
+        [
+          1504,
+          1015
+        ],
+        [
+          938,
+          1581
+        ]
+      ],
+      "Classification Report": {
+        "0": {
+          "precision": 0.6158886158886159,
+          "recall": 0.5970623263199683,
+          "f1-score": 0.6063293690788147,
+          "support": 2519.0
+        },
+        "1": {
+          "precision": 0.6090138674884438,
+          "recall": 0.6276300119094879,
+          "f1-score": 0.6181818181818182,
+          "support": 2519.0
+        },
+        "accuracy": 0.6123461691147281,
+        "macro avg": {
+          "precision": 0.6124512416885298,
+          "recall": 0.6123461691147281,
+          "f1-score": 0.6122555936303165,
+          "support": 5038.0
+        },
+        "weighted avg": {
+          "precision": 0.6124512416885298,
+          "recall": 0.6123461691147281,
+          "f1-score": 0.6122555936303165,
+          "support": 5038.0
+        }
+      }
+    },
+    {
+      "Model": "V6 Pressure Context Gradient Boosting",
+      "Accuracy": 0.6165144898769352,
+      "Confusion Matrix": [
+        [
+          1500,
+          1019
+        ],
+        [
+          913,
+          1606
+        ]
+      ],
+      "Classification Report": {
+        "0": {
+          "precision": 0.6216328222130129,
+          "recall": 0.5954743946010321,
+          "f1-score": 0.6082725060827251,
+          "support": 2519.0
+        },
+        "1": {
+          "precision": 0.6118095238095238,
+          "recall": 0.6375545851528385,
+          "f1-score": 0.6244167962674961,
+          "support": 2519.0
+        },
+        "accuracy": 0.6165144898769352,
+        "macro avg": {
+          "precision": 0.6167211730112683,
+          "recall": 0.6165144898769352,
+          "f1-score": 0.6163446511751106,
+          "support": 5038.0
+        },
+        "weighted avg": {
+          "precision": 0.6167211730112684,
+          "recall": 0.6165144898769352,
+          "f1-score": 0.6163446511751106,
+          "support": 5038.0
+        }
+      }
+    }
+  ]
+}
